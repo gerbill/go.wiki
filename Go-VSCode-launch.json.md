@@ -1,0 +1,20 @@
+Use IntelliSense to learn about possible attributes.  
+Hover to view descriptions of existing attributes.  
+For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387  
+"program": "${fileDirname}"  
+ 
+`.vscode/launch.json`
+```json
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Package",
+      "type": "go",
+      "request": "launch",
+      "mode": "auto",
+      "program": "main.go"
+    }
+  ]
+}
+```
